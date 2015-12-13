@@ -1,3 +1,10 @@
+# nodemcu firmware
+
+http://nodemcu.com/index_en.html
+
+https://github.com/nodemcu/nodemcu-firmware
+
+
 # connect
 
 ```
@@ -12,6 +19,9 @@ print(wifi.sta.getip())
 
 
 # Snippets
+
+http://esp8266.co.uk/
+
 
 ```
 local pin = 3            --> GPIO2
@@ -75,6 +85,8 @@ tmr.alarm(0, duration, 1, toggleLED)
 http://benlo.com/esp8266/esp8266QuickStart.html
 
 # Command line interface
+
+https://github.com/paulcuth/esp8266-cli
 
 ```
 $ node -v
