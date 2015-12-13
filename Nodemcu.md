@@ -73,3 +73,44 @@ tmr.alarm(0, duration, 1, toggleLED)
 ## Docs
 
 http://benlo.com/esp8266/esp8266QuickStart.html
+
+# Command line interface
+
+```
+$ node -v
+v0.10.12
+```
+
+```
+$ npm -v
+1.2.32
+$ sudo npm install npm -g
+$ npm -v
+3.5.0
+$ npm install esp8266 -g
+```
+
+```
+$ esp run "print 'Mechanisms, not policy.'"
+Mechanisms, not policy.
+$ esp run "= wifi.sta.status()"
+5
+$ esp run "= wifi.sta.getip()"
+192.168.178.69	255.255.255.0	192.168.178.1
+$ esp file list
+      22 bytes  init.lua
+$ esp file read init.lua
+print("Hello World!")
+$ esp run "= node.heap()"
+20560
+```
+
+esp port set /dev/cu.usbserial-AJ030T8C 
+esp port get
+
+esp file execute init.lua
+esp restart
+
+
+esp file write 512.lua 
+esp file execute 512.lua 
