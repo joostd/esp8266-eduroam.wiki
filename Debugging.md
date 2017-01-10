@@ -63,7 +63,9 @@ In another window, use wpa_supplicant's eapol_test again to see if authenticatio
  
     eapol_test -c ./eapol_test_local.conf.peap -a127.0.0.1  -stesting123
 
-Now check the radius logs to see what RADIUS messages are sent back from iron wifi.
+Note that the default client configuration in `/usr/local/etc/raddb/clients.conf` already contains a localhost entry with secret `testing123`.
+  
+Now check the radius logs to see what RADIUS messages are sent back from ironwifi.
 
-To help parse freeradius log messages, use
+To help read freeradius log messages, use
 http://networkradius.com/freeradius-debugging/
